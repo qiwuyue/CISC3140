@@ -1,0 +1,8 @@
+body {
+    display: flex;
+}
+h1 {
+    color: #943e3e;
+    font-size: 5em;
+    text-align: center;
+}
